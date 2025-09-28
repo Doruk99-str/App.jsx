@@ -1,0 +1,26 @@
+import React from "react";
+
+function App() {
+  const portfolio = [
+    { asset: "Bitcoin", amount: 0.5 },
+    { asset: "Ethereum", amount: 2 },
+    { asset: "Solana", amount: 10 },
+  ];
+
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white">
+      <div className="bg-gray-800 p-8 rounded-2xl shadow-lg">
+        <h1 className="text-2xl font-bold mb-4">My Crypto Portfolio</h1>
+        <ul>
+          {portfolio.map((item, idx) => (
+            <li key={idx} className="mb-2">
+              {item.amount} {item.asset}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+export default App;
